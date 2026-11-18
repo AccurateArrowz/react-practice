@@ -14,16 +14,17 @@ const hotelManagementRouter = createBrowserRouter([
    {
     path: "/",
 
-    element: <RoomTypeAvailabilityProvider>
-      <RoomSelectionsProvider>
-
+    element: 
+     
       <Home></Home>
-      </RoomSelectionsProvider>
-      </RoomTypeAvailabilityProvider>
+
       },
       {
     path: `/hotels/:id`,
-    element: <HotelDetail/> },
+    element:  <RoomSelectionsProvider>
+      <HotelDetail/>
+      </RoomSelectionsProvider>
+ },
   {
     path: "/hotel-management",
     element: <HotelManagementLayout />,
