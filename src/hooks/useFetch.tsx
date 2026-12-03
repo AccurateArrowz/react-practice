@@ -1,5 +1,5 @@
 import { useEffect, useState, useCallback } from "react";
-import { SuccessResponse } from "../api-response";
+import type { SuccessResponse } from "../api-response";
 
 interface UseFetchResult<T> {
   data: T | undefined;

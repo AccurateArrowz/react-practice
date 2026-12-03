@@ -5,7 +5,7 @@ import type { Hotel, RoomTypeWithAvailableRooms } from '../hotel.types';
 import Sidebar from './Sidebar';
 import useFetch from '../../hooks/useFetch';
 import useRoomTypeAvailability from '../hooks/useRoomTypeAvailability';
-import { RoomSelections } from '../context/RoomSelectionsContext';
+import type { RoomSelections } from '../context/RoomSelectionsContext';
 import useRoomSelections from '../hooks/useRoomSelections';
 
 export type FetchAvailableRooms = ({checkInDate, checkOutDate}: {checkInDate: string, checkOutDate: string})=> void;
